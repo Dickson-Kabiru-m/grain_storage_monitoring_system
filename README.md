@@ -1,4 +1,4 @@
-*GRAIN_STORAGE_MONITORING_SYSTEM
+**GRAIN_STORAGE_MONITORING_SYSTEM**
 *This are the steps on how to take the system online and operate it
 *STEP1, POWER:
   * Connect the esp32 to power via the USB cable and connect the 3, 4.2v batteries in the battery holder.
@@ -17,7 +17,7 @@
   <img width="1917" height="577" alt="Installing ESP32 board manager" src="https://github.com/user-attachments/assets/c7a79b02-0c39-44e5-83d1-8cddd2829c56" />
    *Select the one from Espressif Systems.
 
-   *Select the right baud rate the is in the code [baud rate used](grain_monitor/grain_monitor.ino) in serial monitor at the top right.
+   *Select the right baud rate the is in the code [minotor.ino](grain_monitor/grain_monitor.ino) in serial monitor at the top right.
    *The url starting with http:// will be displayed.
    
 *step3, WEBCONTROL:
