@@ -41,12 +41,16 @@ STEP3, URL:
    *The url starting with http:// will be displayed.
 
 
-*Step3, SERIAL MONITOR CONTROL:
-   *USE the commands in[serial_cmd.cpp](grain_monitor/serial_cmd.cpp) for manual controls with serial monitor.
-*step4, WEBCONTROL:
+STEP3, SERIAL MONITOR CONTROL:
+
+
+   * USE the commands in[serial_cmd.cpp](grain_monitor/serial_cmd.cpp) for manual controls with serial monitor.
+
+      
+STEP4, WEBCONTROL:
    * With the device connected to the local network, paste the URL in your browser and it will be connected to the ESP32 webpage.
    * Can be operated manually or auto. In auto, you only type your thresholds and the system runs itself.
-   * 
+
    
 
  
