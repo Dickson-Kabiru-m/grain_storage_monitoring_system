@@ -24,6 +24,8 @@ STEP2, NETWORK:
 
 
 STEP3, URL:
+
+
   *Fire up arduino IDE, or any other app that shows serial monitor via USB. 
   *If you do not have the ESP32 JSON file, paste [esp32 json link](https://espressif.github.io/arduino-esp32/package_esp32_index.json) in the top right 
   File-->Preference-->Additional boards manager URL's and hit ok (internet connection required).
