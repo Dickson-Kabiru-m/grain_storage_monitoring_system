@@ -19,8 +19,7 @@ STEP2, NETWORK:
 
 
 
-
-   *Change the SSID and password names in the file [config.h](grain_monitor/config.h#L7-L8)to a phone network available, no internet required. Connect any other device(s) that you would like to control the system with to the same network.
+*Change the SSID and password names in the file [config.h](grain_monitor/config.h#L7-L8)to a phone network available, no internet required. Connect any other      device(s) that you would like to control the system with to the same network.
 
 
 
