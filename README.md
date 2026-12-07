@@ -35,10 +35,10 @@ STEP3, URL:
 
    * If you do not have the ESP32 board manager, go to board manager and write esp32.
   <img width="1917" height="577" alt="Installing ESP32 board manager" src="https://github.com/user-attachments/assets/c7a79b02-0c39-44e5-83d1-8cddd2829c56" />
-   *Select the one from Espressif Systems.
+   * Select the one from Espressif Systems.
 
-   *Select the right baud rate the is in the code [monitor.ino](grain_monitor/grain_monitor.ino#L22) in serial monitor at the top right.
-   *The url starting with http:// will be displayed.
+   * Select the right baud rate the is in the code [monitor.ino](grain_monitor/grain_monitor.ino#L22) in serial monitor at the top right.
+   * The url starting with http:// will be displayed.
 
 
 STEP3, SERIAL MONITOR CONTROL:
