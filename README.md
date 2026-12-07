@@ -16,9 +16,16 @@ STEP1, POWER:
 
 
 STEP2, NETWORK:
+
+
+
+
    *Change the SSID and password names in the file [config.h](grain_monitor/config.h#L7-L8)to a phone network available, no internet required. Connect any other device(s) that you would like to control the system with to the same network.
 
-*Step3, URL:
+
+
+
+STEP3, URL:
   *Fire up arduino IDE, or any other app that shows serial monitor via USB. 
   *If you do not have the ESP32 JSON file, paste [esp32 json link](https://espressif.github.io/arduino-esp32/package_esp32_index.json) in the top right 
   File-->Preference-->Additional boards manager URL's and hit ok (internet connection required).
