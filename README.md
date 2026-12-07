@@ -33,7 +33,7 @@ STEP3, URL:
   <img width="1917" height="657" alt="image" src="https://github.com/user-attachments/assets/24437a0b-cb80-406e-8b25-ae8c34d15e49" />
 
 
-  *If you do not have the ESP32 board manager, go to board manager and write esp32.
+   * If you do not have the ESP32 board manager, go to board manager and write esp32.
   <img width="1917" height="577" alt="Installing ESP32 board manager" src="https://github.com/user-attachments/assets/c7a79b02-0c39-44e5-83d1-8cddd2829c56" />
    *Select the one from Espressif Systems.
 
